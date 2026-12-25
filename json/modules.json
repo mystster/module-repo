@@ -9,7 +9,7 @@
   "description": null,
   "metadata": {
     "version": 1,
-    "timestamp": 1798173294.31454
+    "timestamp": 1798203649.342916
   },
   "modules": [
     {
@@ -35,7 +35,7 @@
       "features": {
         "post_fs_data": true
       },
-      "stars": 618,
+      "stars": 617,
       "track": {
         "type": "GIT",
         "added": null,
@@ -138,7 +138,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 4828,
+      "stars": 4826,
       "track": {
         "type": "GIT",
         "added": null,
@@ -254,7 +254,7 @@
         "sepolicy": true,
         "apks": true
       },
-      "stars": 6572,
+      "stars": 6573,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1723905223.0,
@@ -418,7 +418,7 @@
         "action": true,
         "apks": true
       },
-      "stars": 13684,
+      "stars": 13690,
       "track": {
         "type": "GIT",
         "added": null,
@@ -473,7 +473,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 26340,
+      "stars": 26356,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -518,7 +518,7 @@
         "sepolicy": true,
         "webroot": true
       },
-      "stars": 11756,
+      "stars": 11762,
       "track": {
         "type": "GIT",
         "added": null,
