@@ -9,7 +9,7 @@
   "description": null,
   "metadata": {
     "version": 1,
-    "timestamp": 1798507677.088304
+    "timestamp": 1798554629.288581
   },
   "modules": [
     {
@@ -138,7 +138,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 4839,
+      "stars": 4841,
       "track": {
         "type": "GIT",
         "added": null,
@@ -200,7 +200,7 @@
         "post_mount": true,
         "boot_completed": true
       },
-      "stars": 2892,
+      "stars": 2891,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -309,7 +309,7 @@
         "post_fs_data": true,
         "zygisk": true
       },
-      "stars": 2720,
+      "stars": 2721,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -473,7 +473,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 26476,
+      "stars": 26497,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -518,7 +518,7 @@
         "sepolicy": true,
         "webroot": true
       },
-      "stars": 11860,
+      "stars": 11887,
       "track": {
         "type": "GIT",
         "added": null,
