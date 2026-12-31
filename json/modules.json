@@ -9,7 +9,7 @@
   "description": null,
   "metadata": {
     "version": 1,
-    "timestamp": 1798637925.579139
+    "timestamp": 1798675939.333094
   },
   "modules": [
     {
@@ -35,7 +35,7 @@
       "features": {
         "post_fs_data": true
       },
-      "stars": 622,
+      "stars": 621,
       "track": {
         "type": "GIT",
         "added": null,
@@ -138,7 +138,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 4844,
+      "stars": 4843,
       "track": {
         "type": "GIT",
         "added": null,
@@ -200,7 +200,7 @@
         "post_mount": true,
         "boot_completed": true
       },
-      "stars": 2894,
+      "stars": 2896,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -309,7 +309,7 @@
         "post_fs_data": true,
         "zygisk": true
       },
-      "stars": 2725,
+      "stars": 2726,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -418,7 +418,7 @@
         "action": true,
         "apks": true
       },
-      "stars": 13720,
+      "stars": 13723,
       "track": {
         "type": "GIT",
         "added": null,
@@ -473,7 +473,7 @@
         "sepolicy": true,
         "zygisk": true
       },
-      "stars": 26525,
+      "stars": 26534,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -518,7 +518,7 @@
         "sepolicy": true,
         "webroot": true
       },
-      "stars": 11923,
+      "stars": 11930,
       "track": {
         "type": "GIT",
         "added": null,
